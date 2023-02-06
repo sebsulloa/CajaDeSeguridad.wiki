@@ -17,7 +17,3 @@
 * [Diseño UML de la solución](Diseno-UML-de-la-solución)
 
 ***
-
-#### Glosario
-
-* [Glosario de conceptos](Glosario)
