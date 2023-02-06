@@ -18,8 +18,6 @@
 |Elemento-Tarjeta|Se define la Tarjeta como un subtipo de Elemento.| |
 |Elemento-Identificación|Se define la Identificación como un subtipo de Elemento.| |
 |Elemento-Secreto|Se define el Secreto como un subtipo de Elemento.| |
-|Secreto-Clave|Relaciona el Secreto con su respectiva Clave. Un Secreto debe tener únicamente una Clave.| |
-| |La clave no conoce el Secreto al que pertenece.| |
-|Login-Clave|Relaciona el Login con su respectiva Clave. Un Login debe tener únicamente una Clave.| |
-| |La Clave no conoce el Login al que pertenece.| |
+|Secreto-Clave|Relaciona el Secreto con su respectiva Clave. Un Secreto debe tener únicamente una Clave.La clave no conoce el Secreto al que pertenece.|
+|Login-Clave|Relaciona el Login con su respectiva Clave. Un Login debe tener únicamente una Clave.La Clave no conoce el Login al que pertenece.|
 |Tarjeta-Clave|Relaciona la Tarjeta con su respectiva Clave. Una Tarjeta debe tener únicamente una Clave. La clave no conoce la Tarjeta a la que pertenece.| |
