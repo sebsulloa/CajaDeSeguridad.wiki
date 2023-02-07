@@ -1,0 +1,16 @@
+|Código|Nombre|Descripción|Responsable|
+|:----|:----|:----|:----|
+|HU001|Ingresar a la aplicación|Como usuario quiero hacer login en la aplicación utilizando una clave maestra, para administrar la información de elementos y claves que tengo guardados en la Caja de Seguridad.|<<@usuario>>|
+|HU002|Ver elementos guardados|Como usuario quiero ver la información de los elementos con su respectivo nombre, su tipo (login, tarjeta, identificación o secreto) y clave, para verificar que los datos guardados estén correctos|<<@usuario>>|
+|HU003|Editar elementos guardados|Como usuario quiero editar el nombre, el tipo de un elemento o sus propiedades, para actualizar o corregir la información|<<@usuario>>|
+|HU004|Borrar elementos guardados|Como usuario quiero borrar un elemento para corregir la información de la Caja de Seguridad|<<@usuario>>|
+|HU005|Crear un elemento de login|Como usuario quiero crear un elemento, con tipo Login, con un nombre, un email, un usuario, una clave, una URL y una nota de texto, para manejar información de ingreso (login) en sitios web o en aplicaciones|<<@usuario>>|
+|HU006|Crear un elemento de secreto personal|Como usuario quiero crear un elemento con tipo secreto, un nombre, un secreto, una clave, y una nota de texto, para manejar mis secretos personales|<<@usuario>>|
+|HU007|Crear un elemento de tarjetas bancarias|Como usuario quiero crear un elemento con tipo tarjeta, un nombre, un número, un titular, una fecha de vencimiento, un código de seguridad (CVV), una clave, una dirección, un teléfono y una nota de texto, para manejar información de tarjetas bancarias|<<@usuario>>|
+|HU008|Crear un elemento de documentos de identificación|Como usuario quiero crear un elemento con tipo identificación, un nombre, un número, un nombre completo, una fecha de nacimiento, una fecha de expedición, una fecha de vencimiento y una nota de texto, para manejar información de documentos de identificación|<<@usuario>>|
+|HU009|Ver claves favoritas|Como usuario quiero ver la información de las claves con su nombre y una pista, para verificar que los datos guardados estén correctos|<<@usuario>>|
+|HU010|Editar claves favoritas|Como usuario quiero editar el nombre de una clave, su valor (con confirmación) o su pista para actualizar o corregir la información|<<@usuario>>|
+|HU011|Borras claves favoritas|Como usuario quiero borrar una clave para corregir la información|<<@usuario>>|
+|HU012|Crear una clave favorita|Como usuario quiero crear una clave con su nombre, su valor, su confirmación y su pista para manejar las claves que se utilizan en los elementos de login, secreto y tarjeta|<<@usuario>>|
+|HU013|Autogenerar una clave segura|Como usuario quiero generar automáticamente una clave que incluya números, combinación de letras mayúsculas y minúsculas, caracteres especiales (? - * ! @ # $ / () {} = . , ; :), una longitud mayor o igual a 8 caracteres y que no tenga espacios en blanco, para tener claves de mayor seguridad en mis elementos|<<@usuario>>|
+|HU014|Crear reporte de seguridad|Como usuario quiero crear un reporte de seguridad con el listado de cuántos elementos por tipo hay en la caja, el listado de claves inseguras, elementos que se vencen en menos de 3 meses, la lista de claves más usadas y el nivel de seguridad, para conocer los indicadores de seguridad de la Caja de Seguridad|<<@usuario>>|
