@@ -6,11 +6,11 @@
 |[HU004](HU004)|Crear elemento Secreto|Como usuario quiero crear elementos de tipo Secreto con nombre, secreto, clave y una nota para guardar y acceder a mis secretos.|Daniela|
 |[HU005](HU005)|Crear elemento Tarjeta|Como usuario quiero crear un elemento con tipo tarjeta, un nombre, un número, un titular, una fecha de vencimiento, un código de seguridad (CVV), una clave, una dirección, un teléfono y una nota de texto, para manejar información de tarjetas bancarias|Sebastian|
 |[HU006](HU006)|Crear elementos Identificación|Como usuario quiero crear elementos de tipo Identificación con nombre, número, nombre completo, fecha de nacimiento, fecha de expedición, fecha de vencimiento y una nota para guardar la información de todos mis documentos de identificación.|Daniela|
-|[HU007](HU007)|Editar elementos|Como usuario quiero editar mis elementos para poder tener un registro actualizado de estos.|Sebastian|
+|[HU007](HU007)|Editar elementos|Como usuario quiero editar el nombre, clave, la confirmación y pista de mis claves para poder tener un registro actualizado de estas.|Sebastian|
 |[HU008](HU008)|Borrar elementos|Como usuario quiero borrar un elemento para corregir la información de la Caja de Seguridad|Daniela|
-|[HU009](HU009)|Listar claves favoritas| |Sebastian|
+|[HU009](HU009)|Listar claves favoritas|Como usuario quiero tener un listado mis claves favoritas con su respectivo nombre para tener un inventario de los mismas. |Sebastian|
 |[HU010](HU010)|Crear clave|Como usuario quiero crear Claves en mi listado de claves favoritas con el nombre, clave, una confirmación de clave, y una pista para poderlas asignar a un elemento cuando hago el proceso de crear un Login, Tarjeta o Secreto.|Daniela|
-|[HU011](HU011)|Editar Clave|Como usuario quiero ver la información de las claves con su nombre y una pista, para verificar que los datos guardados estén correctos|Sebastian|
+|[HU011](HU011)|Editar Clave|Como usuario quiero editar el nombre de una clave, su valor (con confirmación) o su pista para actualizar o corregir la información|Sebastian|
 |[HU012](HU012)|Borrar clave|Como usuario quiero borrar mis claves para que mi lista de claves favoritas se mantenga actualizada.|Daniela|
 |[HU013](HU013)|Crear clave automática|Como usuario quiero que la aplicación pueda generar claves automáticas con una longitud mayor o igual a 8 caracteres, números, letras mayúsculas y minúsculas, al menos un carácter especial (? - * ! @ # $ / () {} = . , ; :) y sin espacios en blanco para tener claves seguras de manera rápida.|Sebastian|
 |[HU014](HU014)|Ver reporte|Como usuario quiero tener un reporte con la cantidad de claves inseguras que tengo, la cantidad de elementos próximos a vencer, la cantidad de claves usadas más de una vez, mi nivel de seguridad, y cuantos elementos hay por cada tipo de elemento para poder tener un mejor manejo y administración de mis elementos y claves.|Daniela|
