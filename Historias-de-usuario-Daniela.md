@@ -10,7 +10,7 @@
 |HU007	Editar elementos	Como usuario quiero editar mis elementos para poder tener un registro actualizado de estos.	|
 |HU008	Borrar elementos	Como usuario quiero borrar elementos para eliminar los elementos con los que ya no cuento.	Usuario|
 |HU009	Listar claves favoritas	Como usuario quiero tener un listado mis claves favoritas con su respectivo nombre para tener un inventario de los mismas.	Usuario|
-|HU010	Crear clave	Como usuario quiero crear Claves en mi listado de claves favoritas con el nombre| clave| una confirmación de clave| y una pista para poderlas asignar a un elemento cuando hago el proceso de crear un Login| Tarjeta o Secreto. 	Usuario|
+|HU010	Crear clave	Como usuario quiero crear Claves en mi listado de claves favoritas con el nombre| clave| una confirmación de clave| y una pista para poderlas asignar a un elemento cuando hago el proceso de crear un Login| Tarjeta o Secreto.	Usuario|
 |HU011	Editar Clave	Como usuario quiero editar el nombre| clave| la confirmación y pista de mis claves para poder tener un registro actualizado de estas.	Usuario|
 |HU012	Borrar clave	Como usuario quiero borrar mis claves para que mi lista de claves favoritas se mantenga actualizada.	Usuario|
 |HU013	Crear clave automática	Como usuario quiero que la aplicación pueda generar claves automáticas con una longitud mayor o igual a 8 caracteres| números| letras mayúsculas y minúsculas| al menos un carácter especial (? - * ! @ # $ / () {} = . | ; :) y sin espacios en blanco para tener claves seguras de manera rápida.	Usuario|
