@@ -20,5 +20,5 @@
 |Elemento-Identificación|Se define la Identificación como un subtipo de Elemento.| |
 |Elemento-Secreto|Se define el Secreto como un subtipo de Elemento.| |
 |Secreto-Clave|Relaciona el Secreto con su respectiva Clave. Un Secreto debe tener una Clave. Una Clave puede estar presente en muchos Secretos.|
-|Login-Clave|Relaciona el Login con su respectiva Clave. Un Login debe tener únicamente una Clave. Una Clave puede estar presente en muchos Logins.|
+|Login-Clave|Relaciona el Login con su respectiva Clave. Un Login debe tener una Clave. Una Clave puede estar presente en muchos Logins.|
 |Tarjeta-Clave|Relaciona la Tarjeta con su respectiva Clave. Una Tarjeta debe tener una Clave.  Una Clave puede estar presente en muchas Tarjetas| |
